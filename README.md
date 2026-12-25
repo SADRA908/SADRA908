@@ -1,8 +1,14 @@
+![Sadra Saleh — Medical Research / Software Development](Jobbers-Cover-1.png)
+
 # Sadra Saleh
 
 **Medical student · Medical education technology · Research & software prototypes**
 
 I study medicine at Isfahan University of Medical Sciences and work at the intersection of medical education, clinical simulation, evidence synthesis and software development.
+
+## Project overview
+
+![PatientSim, WardBrain and Vortex Noir — portfolio branding](Jobbers-Achievements%281%29.png)
 
 ## Selected projects
 
