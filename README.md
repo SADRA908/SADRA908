@@ -24,29 +24,87 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 | **LedgerFlow / PrintKit / PackBench** | Data, printable reporting and inventory workflow prototypes. |
 | **Narenj / Saffrilune** | Original catalogue and brand design demonstrations. |
 
-## Screens from working prototypes
+## Visual portfolio
+
+Original prototypes and visual evidence. The previews below are deliberately limited to fictional or synthetic examples and public-facing interface details.
+
+### Medical education and simulation
 
 **Patient Sim · Fictional bedside simulation** — scripted patient and companion interactions, educational observations and simulated trends. [Watch the 38-second video](PatientSim-Public-Demo.mp4).
 
 **WardBrain · Historical UI preview** — student-focused rounds and bilingual note-drafting workflow. The sample record has been omitted.
 
-![WardBrain interface preview](WardBrain-Public-UI.jpg)
+[<img src="WardBrain-Public-UI.jpg" width="360" alt="WardBrain historical interface preview">](WardBrain-Public-UI.jpg)
+
+**Vortex Noir · Study filters** — lesson, focus and format navigation. Study questions and answer content are not included.
+
+[<img src="Vortex-Noir-Study-Filters.png" width="540" alt="Vortex Noir study navigation">](Vortex-Noir-Study-Filters.png)
+
+**Materia / PharmaAtlas · Learning navigation** — organized pharmacology study interface; not a drug database or prescribing recommendation.
+
+![Materia learning navigation](Materia-PharmaAtlas-Study-Preview.png)
+
+**StationStudio · Simulated OSCE observer** — a fictional handover exercise and checklist.
+
+![StationStudio](StationStudio-Preview.png)
+
+**RxAudit Lab · Documentation teaching edition** — comparison of fictional records in an educational workflow; not clinical advice.
+
+![RxAudit fictional documentation exercise](RxAudit-Educational-Preview.png)
+
+### Research and long-document workflows
+
+**EvidenceStudio / EffectDesk / ReportDesk** — workspace for structured screening, preparation of study-level effect data and manuscript reporting evidence. Manual review remains essential; no automatic pooling or reporting certification is claimed.
+
+![Research workspace](EvidenceStudio-EffectDesk-ReportDesk-Preview.png)
+
+**Athena · Long-document evidence extraction** — illustrated report of a synthetic 500-page text PDF test (499 readable pages, one deliberately blank; 25/25 retrieval and integrity checks) and a separate 300-page synthetic fixture. Generated test evidence, not an Athena interface screenshot or a validated OCR, model-inference or medical workflow.
+
+![Athena synthetic long-PDF evidence report](Athena-LongPDF-Evidence-Preview.png)
+
+### Operations, education and business tools
 
 **DarsDesk · Persian-first offline learning dashboard** — sample data.
 
 ![DarsDesk Persian dashboard](dashboard-1460.png)
 
+**RosterDesk · Shift planning prototype** — fictional staff and monthly schedule, warning and availability views.
+
+![RosterDesk sample roster](RosterDesk-Preview.png)
+
+**LedgerFlow / PrintKit · Statement prototype** — synthetic statement layout, not accounting certification, actual financial records or tax documents.
+
+![LedgerFlow sample statement](LedgerFlow-Statement-Preview.png)
+
 **PrintKit · Offline report and print layout** — fictional sample receipt.
 
 ![PrintKit preview with printed sample](PrintKit-Preview.png)
+
+**PackBench · Packing workflow** — fictional orders, sample parcels and printable label preview; no real customer/shipping data.
+
+![PackBench sample orders](PackBench-Preview.png)
+
+### Engineering and visual design
+
+**RoboLab · Assembly review prototype** — educational concept illustration, component inventory and stored joint review; not a manufacturing guide or hardware safety certification.
+
+![RoboLab assembly review](RoboLab-Assembly-Review-Preview.png)
 
 **3D catalogue prototype · Object study** — fictional model, colour and viewpoint controls.
 
 ![3D catalogue prototype](Catalog-3D-Candidate01-Preview.png)
 
-**Athena · Long-document evidence extraction** — illustrated report of a synthetic 500-page text PDF test (499 readable pages, one deliberately blank; 25/25 retrieval and integrity checks) and a separate 300-page synthetic fixture. This is generated test evidence, not a screenshot of the Athena interface or a validated OCR, model-inference or medical workflow.
+**Atlas Materials · Fictional material catalogue** — bilingual trade-inquiry concept and illustrative swatches, not actual inventory or prices.
 
-![Athena synthetic long-PDF evidence report](Athena-LongPDF-Evidence-Preview.png)
+![Atlas sample material catalogue](Atlas-Materials-Preview.png)
+
+**Narenj · Sample café menu** — Persian/English menu concept, fictional items and prices.
+
+[<img src="Narenj-Menu-Preview.png" width="640" alt="Narenj sample café menu">](Narenj-Menu-Preview.png)
+
+**Saffrilune · Original café identity study** — fictional, self-initiated branding concept with illustrative logo, signage, cup and menu applications; no real client association.
+
+![Saffrilune fictional identity study](Saffrilune-Brand-Concept.png)
 
 ## Research
 
