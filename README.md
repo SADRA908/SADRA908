@@ -44,6 +44,10 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 
 ![3D catalogue prototype](Catalog-3D-Candidate01-Preview.png)
 
+**Athena · Long-document evidence extraction** — illustrated report of a synthetic 500-page text PDF test (499 readable pages, one deliberately blank; 25/25 retrieval and integrity checks) and a separate 300-page synthetic fixture. This is generated test evidence, not a screenshot of the Athena interface or a validated OCR, model-inference or medical workflow.
+
+![Athena synthetic long-PDF evidence report](Athena-LongPDF-Evidence-Preview.png)
+
 ## Research
 
 - **Co-author** — *Suspected Microvascular Occlusion Syndrome Following Scorpion Envenomation: A Pediatric Case Report* (2026), Case Reports in Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42979050/) · [DOI](https://doi.org/10.1155/crpe/3601171)
