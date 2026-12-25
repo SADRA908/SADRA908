@@ -24,6 +24,20 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 | **LedgerFlow / PrintKit / PackBench** | Data, printable reporting and inventory workflow prototypes. |
 | **Narenj / Saffrilune** | Original catalogue and brand design demonstrations. |
 
+## Screens from working prototypes
+
+**DarsDesk · Persian-first offline learning dashboard** — sample data.
+
+![DarsDesk Persian dashboard](dashboard-1460.png)
+
+**PrintKit · Offline report and print layout** — fictional sample receipt.
+
+![PrintKit preview with printed sample](PrintKit-Preview.png)
+
+**3D catalogue prototype · Object study** — fictional model, colour and viewpoint controls.
+
+![3D catalogue prototype](Catalog-3D-Candidate01-Preview.png)
+
 ## Research
 
 - **Co-author** — *Suspected Microvascular Occlusion Syndrome Following Scorpion Envenomation: A Pediatric Case Report* (2026), Case Reports in Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42979050/) · [DOI](https://doi.org/10.1155/crpe/3601171)
@@ -34,4 +48,4 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 
 Open to educational and academic collaboration, research discussions, software demonstrations and licensing inquiries.
 
-> Projects listed here are educational or software prototypes. Clinical demonstrations use fictional or synthetic examples and are not validated clinical decision support. Source code, patient records, private datasets and executable applications are not included. Visual previews will be added after review.
+> Projects listed here are educational or software prototypes. Clinical demonstrations use fictional or synthetic examples and are not validated clinical decision support. Source code, patient records, private datasets and executable applications are not included. Additional visual previews will be added after review.
