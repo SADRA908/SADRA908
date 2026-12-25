@@ -26,6 +26,12 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 
 ## Screens from working prototypes
 
+**Patient Sim · Fictional bedside simulation** — scripted patient and companion interactions, educational observations and simulated trends. [Watch the 38-second video](PatientSim-Public-Demo.mp4).
+
+**WardBrain · Historical UI preview** — student-focused rounds and bilingual note-drafting workflow. The sample record has been omitted.
+
+![WardBrain interface preview](WardBrain-Public-UI.jpg)
+
 **DarsDesk · Persian-first offline learning dashboard** — sample data.
 
 ![DarsDesk Persian dashboard](dashboard-1460.png)
