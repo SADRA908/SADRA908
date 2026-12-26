@@ -29,6 +29,18 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 
 Original prototypes and visual evidence. The previews below are deliberately limited to fictional or synthetic examples and public-facing interface details.
 
+### High-resolution visual gallery
+
+Five reviewed interface compositions, each on a **3840 × 2160 canvas** created by upscaling existing screenshots. These are not native 4K captures. They depict the educational prototypes and related research tools, not validated clinical or engineering performance. The Patient Sim source frame retains its earlier private-demo label; this fictional still is released here as an approved public portfolio visual.
+
+| Project | Preview |
+| :--- | :--- |
+| Athena · source-grounded synthetic study notes | [<img src="Athena-StudyFlow-4K-Canvas-Upscaled.png" width="460" alt="Athena 4K canvas from existing study interface">](Athena-StudyFlow-4K-Canvas-Upscaled.png) |
+| Patient Sim · fictional simulation | [<img src="PatientSim-Fictional-4K-Canvas-Upscaled.png" width="460" alt="Patient Sim fictional bedside 4K canvas">](PatientSim-Fictional-4K-Canvas-Upscaled.png) |
+| Manuscript Desk · related research-suite overview | [<img src="Manuscript-Desk-4K-Canvas-Upscaled.png" width="460" alt="EvidenceStudio, EffectDesk and ReportDesk interface overview on a 4K canvas">](Manuscript-Desk-4K-Canvas-Upscaled.png) |
+| WardBrain · historical UI, sample record omitted | [<img src="WardBrain-Historical-4K-Canvas-Upscaled.png" width="460" alt="WardBrain 4K canvas, historical interface">](WardBrain-Historical-4K-Canvas-Upscaled.png) |
+| RoboLab · illustrative classroom assembly | [<img src="RoboLab-Assembly-4K-Canvas-Upscaled.png" width="460" alt="RoboLab 4K canvas, educational assembly review">](RoboLab-Assembly-4K-Canvas-Upscaled.png) |
+
 ### Medical education and simulation
 
 **Patient Sim · Fictional bedside simulation** — scripted patient and companion interactions, educational observations and simulated trends. [Watch the 38-second video](PatientSim-Public-Demo.mp4).
