@@ -16,8 +16,9 @@ I study medicine at Isfahan University of Medical Sciences and work at the inter
 | :--- | :--- |
 | **Patient Sim** | Fictional virtual patients, simulated observations, learner actions and debriefs. |
 | **WardBrain / WardMind** | Offline educational ward workflow and structured handover. |
+| **Athena** | Source-grounded study workspace and synthetic-document retrieval demonstrations. |
 | **Vortex Noir** | Short-form medical learning and recall interface. |
-| **EvidenceStudio / EffectDesk / ReportDesk** | Structured evidence screening, effect-data preparation and reporting review. |
+| **EvidenceStudio / EffectDesk / ReportDesk / Manuscript Desk** | Structured evidence screening, effect-data preparation and review of author-entered reporting evidence. |
 | **StationStudio / RxAudit** | Simulated OSCE practice and medication-documentation exercises. |
 | **RoboLab** | Interactive mechatronics learning and component exploration. |
 | **DarsDesk / RosterDesk** | Bilingual education and scheduling interfaces. |
@@ -32,9 +33,15 @@ Original prototypes and visual evidence. The previews below are deliberately lim
 
 **Patient Sim · Fictional bedside simulation** — scripted patient and companion interactions, educational observations and simulated trends. [Watch the 38-second video](PatientSim-Public-Demo.mp4).
 
+[<img src="PatientSim-Tablet-Public-Preview.png" width="720" alt="Patient Sim tablet view, fictional bedside case and simulated observations">](PatientSim-Tablet-Public-Preview.png)
+
+*Native 1194 × 834 visual capture of an educational simulation. All case values and identities are fictional; interface controls are not clinical recommendations.*
+
 **WardBrain · Historical UI preview** — student-focused rounds and bilingual note-drafting workflow. The sample record has been omitted.
 
 [<img src="WardBrain-Public-UI.jpg" width="360" alt="WardBrain historical interface preview">](WardBrain-Public-UI.jpg)
+
+[Watch the 15-second narrated historical interface overview](WardBrain-Historical-UI-Narrated-Public.mp4). It is a visual overview, not an interactive or clinical validation.
 
 **Vortex Noir · Study filters** — lesson, focus and format navigation. Study questions and answer content are not included.
 
@@ -58,9 +65,17 @@ Original prototypes and visual evidence. The previews below are deliberately lim
 
 ![Research workspace](EvidenceStudio-EffectDesk-ReportDesk-Preview.png)
 
+**Manuscript Desk · Educational research workflow candidate** — writer-entered draft sections, evidence locators and independent review status. This listing is descriptive; the image above depicts the related EvidenceStudio / EffectDesk / ReportDesk tools, not a Manuscript Desk screenshot. The candidate does not write papers on behalf of researchers or certify reporting compliance.
+
 **Athena · Long-document evidence extraction** — illustrated report of a synthetic 500-page text PDF test (499 readable pages, one deliberately blank; 25/25 retrieval and integrity checks) and a separate 300-page synthetic fixture. Generated test evidence, not an Athena interface screenshot or a validated OCR, model-inference or medical workflow.
 
 ![Athena synthetic long-PDF evidence report](Athena-LongPDF-Evidence-Preview.png)
+
+**Athena · StudyFlow interactive prototype** — source-grounded study prompts, revealable indexed passages, learner self-rating and switching between fictional source documents. This is a deterministic educational demonstration, not generated teaching or clinical guidance.
+
+[<img src="Athena-StudyFlow-Public-Preview.jpg" width="720" alt="Athena synthetic study classroom at 1280 by 720 pixels">](Athena-StudyFlow-Public-Preview.jpg)
+
+[Watch the 17-second English-narrated study workflow](Athena-StudyFlow-Public-Demo.mp4). The preview is a native 1280 × 720 frame, not a 4K image.
 
 ### Operations, education and business tools
 
